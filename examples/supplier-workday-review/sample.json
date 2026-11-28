@@ -1,0 +1,6 @@
+{
+  "case_id": "WORKDAY-DEMO-01",
+  "order_id": "ORDER-DEMO-A",
+  "as_of": "2026-11-28T12:30:30Z",
+  "description": "按明确的合成工厂工作日历复核3个工作日交期，不计基准日，覆盖不足时保留未知，交采购员审核。"
+}

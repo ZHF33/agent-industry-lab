@@ -1,0 +1,22 @@
+{
+  "source": "order-calendar-demo-01",
+  "order_id": "ORDER-DEMO-A",
+  "issued_at": "2026-11-28T12:30:00Z",
+  "declared_complete": true,
+  "release_date": "2026-11-27",
+  "calendar": {
+    "source": "plant-calendar-demo-01",
+    "from": "2026-11-01",
+    "through": "2026-12-31",
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "overrides": {
+      "2026-11-30": false
+    }
+  }
+}
