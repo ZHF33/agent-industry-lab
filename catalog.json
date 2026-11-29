@@ -734,6 +734,21 @@
       "model_verified": false,
       "n8n_verified": false,
       "dify_verified": false
+    },
+    {
+      "id": "resource-deadlock-review",
+      "kind": "agent",
+      "status": "source-released",
+      "page": "examples/resource-deadlock-review/README.md",
+      "stack": [
+        "LangGraph",
+        "n8n",
+        "FastAPI",
+        "Ollama"
+      ],
+      "model_verified": false,
+      "n8n_verified": false,
+      "dify_verified": false
     }
   ]
 }

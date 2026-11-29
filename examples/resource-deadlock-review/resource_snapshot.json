@@ -1,0 +1,41 @@
+{
+  "source": "resource-snapshot-demo-01",
+  "cell_id": "CELL-DEMO-A",
+  "issued_at": "2026-11-29T12:30:00Z",
+  "declared_complete": true,
+  "atomic_snapshot": true,
+  "tasks": [
+    "TASK-A",
+    "TASK-B",
+    "TASK-C"
+  ],
+  "resources": [
+    "JIG-1",
+    "JIG-2",
+    "JIG-3"
+  ],
+  "holds": [
+    {
+      "resource_id": "JIG-1",
+      "owner": "TASK-A"
+    },
+    {
+      "resource_id": "JIG-2",
+      "owner": "TASK-B"
+    }
+  ],
+  "waits": [
+    {
+      "task_id": "TASK-A",
+      "resource_id": "JIG-2"
+    },
+    {
+      "task_id": "TASK-B",
+      "resource_id": "JIG-1"
+    },
+    {
+      "task_id": "TASK-C",
+      "resource_id": "JIG-1"
+    }
+  ]
+}

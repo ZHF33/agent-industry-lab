@@ -1,0 +1,6 @@
+{
+  "case_id": "WAIT-DEMO-001",
+  "cell_id": "CELL-DEMO-A",
+  "as_of": "2026-11-29T12:30:30Z",
+  "description": "复核工装等待环，区分环上任务和普通阻塞任务，只提交调度审核。"
+}
