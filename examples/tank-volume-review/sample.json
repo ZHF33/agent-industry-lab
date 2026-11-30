@@ -1,0 +1,6 @@
+{
+  "case_id": "TANK-DEMO-001",
+  "tank_id": "TANK-DEMO-A",
+  "as_of": "2026-11-30T12:30:30Z",
+  "description": "复核125mm液位及正负5mm误差下的容量表体积，只出报告供人工审核。"
+}

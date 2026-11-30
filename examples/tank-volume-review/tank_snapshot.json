@@ -1,0 +1,29 @@
+{
+  "source": "tank-snapshot-demo-01",
+  "tank_id": "TANK-DEMO-A",
+  "issued_at": "2026-11-30T12:30:00Z",
+  "declared_complete": true,
+  "height_mm": 125,
+  "height_error_mm": 5,
+  "table": {
+    "source": "tank-table-demo-v1",
+    "points": [
+      {
+        "height_mm": 0,
+        "volume_l": 0
+      },
+      {
+        "height_mm": 100,
+        "volume_l": 1000
+      },
+      {
+        "height_mm": 200,
+        "volume_l": 2600
+      },
+      {
+        "height_mm": 300,
+        "volume_l": 4500
+      }
+    ]
+  }
+}
