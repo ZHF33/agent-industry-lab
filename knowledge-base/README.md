@@ -49,6 +49,15 @@
 | [39：JSON 重名键与证据保全](39-duplicate-json-keys.md) | 重名解析、证据丢失与入口校验。附离线示例 |
 | [40：齐套约束与限制物料](40-bottlenecks-and-complete-kits.md) | 完整件数、限制物料与未知库存。附离线示例 |
 | [41：已知失败与缺证状态](41-failed-and-missing-evidence.md) | 失败、缺证与必需项聚合。附离线示例 |
+| [42：有序分配与数量守恒](42-ordered-allocation-and-conservation.md) | 按既定顺序分配、循环不变量及数量守恒。附离线示例 |
+| [43：序号边界与缺号区间](43-sequence-bounds-and-gap-ranges.md) | 声明窗口、不同序号与压缩缺号区间。附离线示例 |
+| [44：可复现选样与冻结总体](44-reproducible-sampling-and-frozen-populations.md) | 冻结总体、确定编码与可复查抽样。附离线示例 |
+| [45：滞回阈值、状态记忆与采样中断](45-hysteresis-state-and-sampling-gaps.md) | 双阈值状态记忆、缺测重置与时效。附离线示例 |
+| [46：一对一匹配与增广路径](46-one-to-one-matching-and-augmenting-paths.md) | 一人一岗最大数量匹配与重新配对。附离线示例 |
+| [47：搜索空间与计算预算](47-search-space-and-computation-budgets.md) | 组合数量、固定目标与计算上限。附离线示例 |
+| [48：优先队列、最短路径与不可达](48-priority-queues-and-shortest-paths.md) | 有向地图、优先队列与不可达。附离线示例 |
+| [49：业务日历与覆盖边界](49-business-calendars-and-coverage-boundaries.md) | 工作日计数、覆盖例外与未知日期。附离线示例 |
+| [50：等待图、死锁环与一致快照](50-wait-for-graphs-and-consistent-snapshots.md) | 等待者到持有者的图、逐边环证据与一致采集。附离线示例 |
 
 ## 学习方向
 
