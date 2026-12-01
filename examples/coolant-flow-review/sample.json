@@ -1,0 +1,6 @@
+{
+  "case_id": "FLOW-DEMO-001",
+  "line_id": "COOLANT-DEMO-A",
+  "as_of": "2026-12-01T12:04:30Z",
+  "description": "复核四分钟内冷却液流量累计，缺测段保持未知，只出人工复核报告。"
+}

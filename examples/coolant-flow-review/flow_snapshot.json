@@ -1,0 +1,24 @@
+{
+  "source": "flow-snapshot-demo-01",
+  "line_id": "COOLANT-DEMO-A",
+  "issued_at": "2026-12-01T12:04:00Z",
+  "declared_complete": true,
+  "readings": [
+    {
+      "at": "2026-12-01T12:00:00Z",
+      "flow_ml_min": 600
+    },
+    {
+      "at": "2026-12-01T12:01:00Z",
+      "flow_ml_min": 1200
+    },
+    {
+      "at": "2026-12-01T12:02:00Z",
+      "flow_ml_min": 600
+    },
+    {
+      "at": "2026-12-01T12:04:00Z",
+      "flow_ml_min": 600
+    }
+  ]
+}

@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Coolant Flow Review](examples/coolant-flow-review/README.md) | LangGraph, n8n, FastAPI | Irregular flow integration, sampling gaps and human review |
 | [Tank Volume Review](examples/tank-volume-review/README.md) | LangGraph, n8n, FastAPI | Capacity-table interpolation, height-error bounds and human review |
 | [Resource Deadlock Review](examples/resource-deadlock-review/README.md) | LangGraph, n8n, FastAPI | 工装占用与等待快照 → 逐边等待环证据 → 调度审核 |
 | [Supplier Workday Review](examples/supplier-workday-review/README.md) | LangGraph, n8n, FastAPI | Supplier lead-time dates using explicit plant workdays, overrides and coverage boundaries |
