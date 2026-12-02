@@ -1,0 +1,22 @@
+{
+  "source": "blend-snapshot-demo-01",
+  "blend_id": "BLEND-DEMO-A",
+  "issued_at": "2026-12-02T12:30:00Z",
+  "declared_complete": true,
+  "lots": [
+    {
+      "lot_id": "LOT-LOW",
+      "component_id": "DEMO-SOLIDS",
+      "fraction_bp": 2000,
+      "available_mass_g": 6000,
+      "approved": true
+    },
+    {
+      "lot_id": "LOT-HIGH",
+      "component_id": "DEMO-SOLIDS",
+      "fraction_bp": 6000,
+      "available_mass_g": 4000,
+      "approved": true
+    }
+  ]
+}
