@@ -1,0 +1,6 @@
+{
+  "case_id": "BALANCE-DEMO-001",
+  "plan_id": "PLAN-DEMO-A",
+  "as_of": "2026-12-04T12:30:30Z",
+  "description": "复核两台同型机对不可拆任务的负载平衡，列出完工时间和模型边界，只交计划员审核。"
+}

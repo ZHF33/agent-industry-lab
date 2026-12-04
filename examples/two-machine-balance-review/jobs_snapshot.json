@@ -1,0 +1,40 @@
+{
+  "source": "jobs-snapshot-demo-01",
+  "plan_id": "PLAN-DEMO-A",
+  "issued_at": "2026-12-04T12:30:00Z",
+  "declared_complete": true,
+  "all_jobs_ready": true,
+  "identical_machines": true,
+  "machines": [
+    {
+      "machine_id": "MC-A",
+      "available": true
+    },
+    {
+      "machine_id": "MC-B",
+      "available": true
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "JOB-A",
+      "duration_s": 8
+    },
+    {
+      "job_id": "JOB-B",
+      "duration_s": 7
+    },
+    {
+      "job_id": "JOB-C",
+      "duration_s": 6
+    },
+    {
+      "job_id": "JOB-D",
+      "duration_s": 5
+    },
+    {
+      "job_id": "JOB-E",
+      "duration_s": 4
+    }
+  ]
+}
