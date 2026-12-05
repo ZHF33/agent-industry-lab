@@ -1,0 +1,57 @@
+{
+  "source": "fits-snapshot-demo-01",
+  "assembly_id": "FIT-DEMO-A",
+  "issued_at": "2026-12-05T12:30:00Z",
+  "declared_complete": true,
+  "dimension_unit": "um",
+  "fits": [
+    {
+      "fit_id": "FIT-A",
+      "drawing_revision": "R1",
+      "hole_um": {
+        "lower": 20010,
+        "upper": 20020
+      },
+      "shaft_um": {
+        "lower": 19995,
+        "upper": 20005
+      }
+    },
+    {
+      "fit_id": "FIT-B",
+      "drawing_revision": "R1",
+      "hole_um": {
+        "lower": 20000,
+        "upper": 20020
+      },
+      "shaft_um": {
+        "lower": 19990,
+        "upper": 20005
+      }
+    },
+    {
+      "fit_id": "FIT-C",
+      "drawing_revision": "R1",
+      "hole_um": {
+        "lower": 19980,
+        "upper": 19990
+      },
+      "shaft_um": {
+        "lower": 19995,
+        "upper": 20005
+      }
+    },
+    {
+      "fit_id": "FIT-D",
+      "drawing_revision": "R1",
+      "hole_um": {
+        "lower": 20035,
+        "upper": 20040
+      },
+      "shaft_um": {
+        "lower": 20000,
+        "upper": 20005
+      }
+    }
+  ]
+}

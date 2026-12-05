@@ -1,0 +1,6 @@
+{
+  "case_id": "FIT-CASE-001",
+  "assembly_id": "FIT-DEMO-A",
+  "as_of": "2026-12-05T12:30:30Z",
+  "description": "复核轴孔图样极限尺寸对应的间隙范围，区分目标内、跨界和分离，交工艺员审核。"
+}
