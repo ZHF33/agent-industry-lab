@@ -1,0 +1,17 @@
+{
+  "source": "oee-period-demo-01",
+  "review_id": "OEE-DEMO-A",
+  "issued_at": "2026-12-06T12:30:00Z",
+  "machine_id": "MC-DEMO-A",
+  "product_id": "PRODUCT-DEMO-A",
+  "period_start": "2026-12-06T11:30:00Z",
+  "period_end": "2026-12-06T12:30:00Z",
+  "time_unit": "ms",
+  "declared_complete": true,
+  "first_pass_counts": true,
+  "stop_total_nonoverlapping": true,
+  "planned_production_ms": 3600000,
+  "stop_ms": 600000,
+  "total_count": 500,
+  "good_count": 480
+}
