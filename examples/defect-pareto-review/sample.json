@@ -1,0 +1,6 @@
+{
+  "case_id": "PARETO-CASE-001",
+  "review_id": "PARETO-DEMO-A",
+  "as_of": "2026-12-07T12:30:30Z",
+  "description": "复核独占主缺陷计数、累计覆盖和并列阈值候选，区分频次与严重度，交质量工程师审核。"
+}

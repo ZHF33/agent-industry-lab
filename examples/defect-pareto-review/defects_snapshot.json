@@ -1,0 +1,35 @@
+{
+  "source": "defects-period-demo-01",
+  "review_id": "PARETO-DEMO-A",
+  "issued_at": "2026-12-07T12:30:00Z",
+  "line_id": "LINE-DEMO-A",
+  "product_id": "PRODUCT-DEMO-A",
+  "period_start": "2026-12-07T11:30:00Z",
+  "period_end": "2026-12-07T12:30:00Z",
+  "declared_complete": true,
+  "exclusive_primary_category": true,
+  "inspected_units": 1000,
+  "rejected_units": 100,
+  "counts": [
+    {
+      "category_id": "DEF-A",
+      "count": 40
+    },
+    {
+      "category_id": "DEF-B",
+      "count": 25
+    },
+    {
+      "category_id": "DEF-C",
+      "count": 20
+    },
+    {
+      "category_id": "DEF-D",
+      "count": 10
+    },
+    {
+      "category_id": "DEF-E",
+      "count": 5
+    }
+  ]
+}
