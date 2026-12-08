@@ -1,0 +1,26 @@
+{
+  "source": "pump-readings-demo-01",
+  "review_id": "PUMP-DEMO-A",
+  "issued_at": "2026-12-08T12:30:00Z",
+  "pump_id": "PUMP-01",
+  "operating_point_id": "OP-DEMO-01",
+  "units": {
+    "pressure": "kPa",
+    "flow": "L/min",
+    "electric_power": "W"
+  },
+  "pressure_basis": "gauge_same_reference",
+  "input_power_basis": "measured_real_electrical_whole_unit",
+  "inlet_pressure_kpa": 100,
+  "outlet_pressure_kpa": 400,
+  "flow_l_min": 100,
+  "electric_input_w": 1000,
+  "declared_complete": true,
+  "steady": true,
+  "incompressible": true,
+  "equal_port_elevation": true,
+  "equal_port_velocity": true,
+  "synchronized_readings": true,
+  "electric_boundary_whole_unit": true,
+  "observed_at": "2026-12-08T12:30:00Z"
+}
