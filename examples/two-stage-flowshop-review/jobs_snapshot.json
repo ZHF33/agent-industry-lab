@@ -1,0 +1,40 @@
+{
+  "source": "flowshop-jobs-demo-01",
+  "review_id": "FLOW-DEMO-A",
+  "issued_at": "2026-12-09T12:30:00Z",
+  "time_unit": "s",
+  "declared_complete": true,
+  "all_jobs_ready": true,
+  "nonpreemptive": true,
+  "infinite_interstage_buffer": true,
+  "zero_transfer_time": true,
+  "stages": [
+    {
+      "stage_id": "STAGE-A",
+      "machine_id": "MC-A",
+      "available": true
+    },
+    {
+      "stage_id": "STAGE-B",
+      "machine_id": "MC-B",
+      "available": true
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "JOB-A",
+      "stage_a_s": 3,
+      "stage_b_s": 4
+    },
+    {
+      "job_id": "JOB-B",
+      "stage_a_s": 2,
+      "stage_b_s": 5
+    },
+    {
+      "job_id": "JOB-C",
+      "stage_a_s": 4,
+      "stage_b_s": 1
+    }
+  ]
+}

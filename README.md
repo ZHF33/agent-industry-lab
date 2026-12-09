@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Two Stage Flowshop Review](examples/two-stage-flowshop-review/README.md) | LangGraph, n8n, FastAPI | Bounded common-order flowshop search, precedence/resource timeline and planner review |
 | [Pump Pressure Power Review](examples/pump-pressure-power-review/README.md) | LangGraph, n8n, FastAPI | Exact pressure-power conversion, measured electrical boundary and human review |
 | [Defect Pareto Review](examples/defect-pareto-review/README.md) | LangGraph, n8n, FastAPI | Reconciled defect frequencies, cumulative coverage with whole tie groups and human review |
 | [OEE Loss Review](examples/oee-loss-review/README.md) | LangGraph, n8n, FastAPI | Exact OEE factors, equivalent loss-time conservation and human review |

@@ -1,0 +1,6 @@
+{
+  "case_id": "FLOW-CASE-001",
+  "review_id": "FLOW-DEMO-A",
+  "as_of": "2026-12-09T12:30:30Z",
+  "description": "复核每项先A后B的两工序共同排列，给出有界穷举、相对时间线和模型内最优性，交计划员审核。"
+}
