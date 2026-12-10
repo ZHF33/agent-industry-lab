@@ -1,0 +1,60 @@
+{
+  "source": "repeatability-readings-demo-01",
+  "review_id": "REPEAT-DEMO-A",
+  "issued_at": "2026-12-10T12:30:00Z",
+  "unit": "um",
+  "resolution_um": 1,
+  "declared_complete": true,
+  "same_conditions": true,
+  "no_adjustment": true,
+  "environment_stable": true,
+  "session_start": "2026-12-10T12:29:20Z",
+  "session_end": "2026-12-10T12:30:00Z",
+  "readings": [
+    {
+      "reading_id": "R-01",
+      "observed_at": "2026-12-10T12:29:20Z",
+      "value_um": 10000,
+      "gauge_id": "G-01",
+      "part_id": "P-01",
+      "operator_id": "OP-01",
+      "procedure_id": "PROC-01"
+    },
+    {
+      "reading_id": "R-02",
+      "observed_at": "2026-12-10T12:29:30Z",
+      "value_um": 10002,
+      "gauge_id": "G-01",
+      "part_id": "P-01",
+      "operator_id": "OP-01",
+      "procedure_id": "PROC-01"
+    },
+    {
+      "reading_id": "R-03",
+      "observed_at": "2026-12-10T12:29:40Z",
+      "value_um": 9998,
+      "gauge_id": "G-01",
+      "part_id": "P-01",
+      "operator_id": "OP-01",
+      "procedure_id": "PROC-01"
+    },
+    {
+      "reading_id": "R-04",
+      "observed_at": "2026-12-10T12:29:50Z",
+      "value_um": 10001,
+      "gauge_id": "G-01",
+      "part_id": "P-01",
+      "operator_id": "OP-01",
+      "procedure_id": "PROC-01"
+    },
+    {
+      "reading_id": "R-05",
+      "observed_at": "2026-12-10T12:30:00Z",
+      "value_um": 9999,
+      "gauge_id": "G-01",
+      "part_id": "P-01",
+      "operator_id": "OP-01",
+      "procedure_id": "PROC-01"
+    }
+  ]
+}

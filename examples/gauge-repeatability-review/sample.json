@@ -1,0 +1,6 @@
+{
+  "case_id": "REPEAT-CASE-001",
+  "review_id": "REPEAT-DEMO-A",
+  "as_of": "2026-12-10T12:30:30Z",
+  "description": "复核同一零件五次读数的离散程度，说明样本标准差、极差、条件与演示阈值；不能据此判准确度或零件合格。"
+}
