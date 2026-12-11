@@ -1,0 +1,31 @@
+{
+  "source": "spare-order-scenarios-demo-01",
+  "review_id": "ORDER-DEMO-A",
+  "issued_at": "2026-12-11T12:30:00Z",
+  "part_id": "SP-01",
+  "horizon_id": "PERIOD-01",
+  "quantity_unit": "piece",
+  "stock_on_hand": 5,
+  "declared_stock_usable": true,
+  "distribution_complete": true,
+  "mutually_exclusive": true,
+  "arrival_before_horizon": true,
+  "no_other_receipts": true,
+  "scenarios": [
+    {
+      "scenario_id": "D-LOW",
+      "demand_qty": 5,
+      "probability_bp": 2500
+    },
+    {
+      "scenario_id": "D-MID",
+      "demand_qty": 10,
+      "probability_bp": 5000
+    },
+    {
+      "scenario_id": "D-HIGH",
+      "demand_qty": 15,
+      "probability_bp": 2500
+    }
+  ]
+}
