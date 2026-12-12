@@ -1,0 +1,41 @@
+{
+  "source": "product-mix-snapshot-demo-01",
+  "review_id": "MIX-DEMO-A",
+  "issued_at": "2026-12-12T12:30:00Z",
+  "horizon_id": "PERIOD-01",
+  "quantity_unit": "piece",
+  "resource_units": {
+    "machine_minutes": "min",
+    "material_units": "piece"
+  },
+  "declared_complete": true,
+  "capacity_dedicated": true,
+  "all_inputs_ready": true,
+  "no_setup_losses": true,
+  "capacities": {
+    "machine_minutes": 10,
+    "material_units": 10
+  },
+  "products": [
+    {
+      "product_id": "SKU-A",
+      "min_qty": 0,
+      "max_qty": 5,
+      "usage_per_unit": {
+        "machine_minutes": 2,
+        "material_units": 3
+      },
+      "contribution_per_unit": 7
+    },
+    {
+      "product_id": "SKU-B",
+      "min_qty": 0,
+      "max_qty": 5,
+      "usage_per_unit": {
+        "machine_minutes": 3,
+        "material_units": 2
+      },
+      "contribution_per_unit": 8
+    }
+  ]
+}

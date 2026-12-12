@@ -929,6 +929,21 @@
       "model_verified": false,
       "n8n_verified": false,
       "dify_verified": false
+    },
+    {
+      "id": "two-product-mix-review",
+      "kind": "agent",
+      "status": "source-released",
+      "page": "examples/two-product-mix-review/README.md",
+      "stack": [
+        "LangGraph",
+        "n8n",
+        "FastAPI",
+        "Ollama"
+      ],
+      "model_verified": false,
+      "n8n_verified": false,
+      "dify_verified": false
     }
   ]
 }
