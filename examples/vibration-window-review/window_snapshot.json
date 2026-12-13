@@ -1,0 +1,57 @@
+{
+  "source": "vibration-window-demo-01",
+  "review_id": "VIB-DEMO-A",
+  "issued_at": "2026-12-13T12:30:00Z",
+  "machine_id": "MC-01",
+  "sensor_id": "VEL-01",
+  "axis": "X",
+  "window_id": "WIN-01",
+  "unit": "um/s",
+  "cadence_us": 10000,
+  "declared_complete": true,
+  "clipping_detected": false,
+  "window_start": "2026-12-13T12:29:59.930Z",
+  "window_end": "2026-12-13T12:30:00.000Z",
+  "samples": [
+    {
+      "sequence": 0,
+      "observed_at": "2026-12-13T12:29:59.930Z",
+      "velocity_um_s": 3000
+    },
+    {
+      "sequence": 1,
+      "observed_at": "2026-12-13T12:29:59.940Z",
+      "velocity_um_s": -1000
+    },
+    {
+      "sequence": 2,
+      "observed_at": "2026-12-13T12:29:59.950Z",
+      "velocity_um_s": 3000
+    },
+    {
+      "sequence": 3,
+      "observed_at": "2026-12-13T12:29:59.960Z",
+      "velocity_um_s": -1000
+    },
+    {
+      "sequence": 4,
+      "observed_at": "2026-12-13T12:29:59.970Z",
+      "velocity_um_s": 3000
+    },
+    {
+      "sequence": 5,
+      "observed_at": "2026-12-13T12:29:59.980Z",
+      "velocity_um_s": -1000
+    },
+    {
+      "sequence": 6,
+      "observed_at": "2026-12-13T12:29:59.990Z",
+      "velocity_um_s": 3000
+    },
+    {
+      "sequence": 7,
+      "observed_at": "2026-12-13T12:30:00.000Z",
+      "velocity_um_s": -1000
+    }
+  ]
+}
