@@ -1,0 +1,6 @@
+{
+  "case_id": "FIT-CASE-001",
+  "review_id": "FIT-DEMO-A",
+  "as_of": "2026-12-16T12:30:30Z",
+  "description": "拟合读数对参考值的直线，保留残差、方向与范围；仅报告人审，不写回标定。"
+}

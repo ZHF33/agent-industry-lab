@@ -1,0 +1,23 @@
+{
+  "source": "linear-fit-points-demo-01",
+  "review_id": "FIT-DEMO-A",
+  "issued_at": "2026-12-16T12:30:00Z",
+  "sensor_id": "S-01",
+  "unit": "um",
+  "declared_complete": true,
+  "same_setup": true,
+  "points": [
+    {
+      "reference_um": 0,
+      "reading_um": 1
+    },
+    {
+      "reference_um": 10,
+      "reading_um": 12
+    },
+    {
+      "reference_um": 20,
+      "reading_um": 21
+    }
+  ]
+}
