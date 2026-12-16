@@ -1,0 +1,30 @@
+{
+  "source": "receiver-observations-demo-01",
+  "review_id": "AIR-DEMO-A",
+  "issued_at": "2026-12-14T12:30:00Z",
+  "receiver_id": "TANK-01",
+  "gas": "dry_air",
+  "receiver_volume_l": 1000,
+  "pressure_unit": "Pa_gauge",
+  "temperature_unit": "mK",
+  "isolated": true,
+  "no_intentional_draw": true,
+  "volume_fixed": true,
+  "temperature_representative": true,
+  "observations": [
+    {
+      "phase": "start",
+      "observed_at": "2026-12-14T12:20:00Z",
+      "gauge_pressure_pa": 700000,
+      "ambient_pressure_pa": 100000,
+      "temperature_mk": 300000
+    },
+    {
+      "phase": "end",
+      "observed_at": "2026-12-14T12:30:00Z",
+      "gauge_pressure_pa": 600000,
+      "ambient_pressure_pa": 100000,
+      "temperature_mk": 300000
+    }
+  ]
+}
