@@ -1,0 +1,18 @@
+{
+  "source": "thermal-assembly-demo-01",
+  "review_id": "GROWTH-DEMO-A",
+  "issued_at": "2026-12-17T12:30:00Z",
+  "assembly_id": "ASSY-01",
+  "material_id": "MAT-DEMO",
+  "reference_length_mm": 1000,
+  "reference_gap_um": 1000,
+  "reference_temperature_mc": 20000,
+  "target_temperature_mc": 80000,
+  "length_unit": "mm",
+  "gap_unit": "um",
+  "temperature_unit": "mC",
+  "frame_fixed": true,
+  "one_end_anchored": true,
+  "uniform_temperature": true,
+  "declared_complete": true
+}
