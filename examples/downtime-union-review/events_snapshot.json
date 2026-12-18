@@ -1,0 +1,27 @@
+{
+  "source": "downtime-events-demo-01",
+  "review_id": "DOWNTIME-DEMO-A",
+  "issued_at": "2026-12-18T12:10:00Z",
+  "asset_id": "MACHINE-01",
+  "window_start": "2026-12-18T12:00:00Z",
+  "window_end": "2026-12-18T12:10:00Z",
+  "interval_semantics": "[start,end)",
+  "declared_complete": true,
+  "events": [
+    {
+      "event_id": "EV-1",
+      "start": "2026-12-18T11:59:00Z",
+      "end": "2026-12-18T12:02:00Z"
+    },
+    {
+      "event_id": "EV-2",
+      "start": "2026-12-18T12:01:00Z",
+      "end": "2026-12-18T12:04:00Z"
+    },
+    {
+      "event_id": "EV-3",
+      "start": "2026-12-18T12:06:00Z",
+      "end": "2026-12-18T12:07:00Z"
+    }
+  ]
+}
