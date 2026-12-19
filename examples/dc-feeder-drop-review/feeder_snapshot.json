@@ -1,0 +1,20 @@
+{
+  "source": "dc-feeder-snapshot-demo-01",
+  "review_id": "FEEDER-DEMO-A",
+  "issued_at": "2026-12-19T12:00:00Z",
+  "feeder_id": "FEEDER-01",
+  "material_id": "MAT-DEMO",
+  "mode": "dc_constant_current",
+  "two_equal_conductors": true,
+  "constant_temperature": true,
+  "declared_complete": true,
+  "one_way_length_mm": 10000,
+  "conductor_area_um2": 2500000,
+  "current_ma": 10000,
+  "supply_mv": 24000,
+  "temperature_mc": 20000,
+  "length_unit": "mm",
+  "area_unit": "um2",
+  "current_unit": "mA",
+  "voltage_unit": "mV"
+}
