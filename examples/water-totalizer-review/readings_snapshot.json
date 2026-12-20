@@ -1,0 +1,24 @@
+{
+  "source": "water-readings-demo-01",
+  "review_id": "TOTALIZER-DEMO-A",
+  "issued_at": "2026-12-20T12:00:20Z",
+  "meter_id": "WATER-01",
+  "count_unit": "tick",
+  "no_reset": true,
+  "forward_only": true,
+  "declared_complete": true,
+  "readings": [
+    {
+      "at": "2026-12-20T12:00:00Z",
+      "count": 980
+    },
+    {
+      "at": "2026-12-20T12:00:10Z",
+      "count": 40
+    },
+    {
+      "at": "2026-12-20T12:00:20Z",
+      "count": 90
+    }
+  ]
+}

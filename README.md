@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Water Totalizer Review](examples/water-totalizer-review/README.md) | LangGraph, n8n, FastAPI | Bounded rollover candidates, ambiguous consumption evidence and human review |
 | [DC Feeder Drop Review](examples/dc-feeder-drop-review/README.md) | LangGraph, n8n, FastAPI | Exact two-wire DC resistance, voltage drop, line loss and engineer review |
 | [Downtime Union Review](examples/downtime-union-review/README.md) | LangGraph, n8n, FastAPI | Window-clipped downtime interval union, duplicate duration evidence and human review |
 | [Thermal Growth Review](examples/thermal-growth-review/README.md) | LangGraph, n8n, FastAPI | Free rod thermal growth, exact remaining gap and engineer review |
