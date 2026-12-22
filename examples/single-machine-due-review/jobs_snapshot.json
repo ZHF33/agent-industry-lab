@@ -1,0 +1,30 @@
+{
+  "source": "single-due-jobs-demo-01",
+  "review_id": "DUE-DEMO-A",
+  "issued_at": "2026-12-22T12:00:00Z",
+  "machine_id": "MACHINE-01",
+  "plan_start": "2026-12-22T12:10:00Z",
+  "time_unit": "s",
+  "single_machine": true,
+  "all_available_at_start": true,
+  "no_setup_time": true,
+  "no_interruptions": true,
+  "declared_complete": true,
+  "jobs": [
+    {
+      "job_id": "JOB-A",
+      "duration_s": 7,
+      "due_after_start_s": 10
+    },
+    {
+      "job_id": "JOB-B",
+      "duration_s": 4,
+      "due_after_start_s": 5
+    },
+    {
+      "job_id": "JOB-C",
+      "duration_s": 6,
+      "due_after_start_s": 12
+    }
+  ]
+}

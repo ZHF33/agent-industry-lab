@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Single Machine Due Review](examples/single-machine-due-review/README.md) | LangGraph, n8n, FastAPI | Earliest-due-date sequence, signed maximum lateness and planner review |
 | [Count By Weight Review](examples/count-by-weight-review/README.md) | LangGraph, n8n, FastAPI | Gross/tare mass intervals, feasible integer part counts and human review |
 | [Water Totalizer Review](examples/water-totalizer-review/README.md) | LangGraph, n8n, FastAPI | Bounded rollover candidates, ambiguous consumption evidence and human review |
 | [DC Feeder Drop Review](examples/dc-feeder-drop-review/README.md) | LangGraph, n8n, FastAPI | Exact two-wire DC resistance, voltage drop, line loss and engineer review |
