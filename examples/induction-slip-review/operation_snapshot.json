@@ -1,0 +1,18 @@
+{
+  "source": "slip-operation-demo-01",
+  "review_id": "SLIP-DEMO-A",
+  "issued_at": "2026-12-23T12:00:00Z",
+  "motor_id": "MOTOR-01",
+  "model": "induction_rotating_field",
+  "frequency_unit": "mHz",
+  "speed_unit": "millirpm",
+  "rotor_shaft_not_gearbox": true,
+  "field_direction_positive": true,
+  "contemporaneous": true,
+  "absolute_bounds_declared": true,
+  "declared_complete": true,
+  "frequency_millihz": 50000,
+  "frequency_error_millihz": 50,
+  "speed_millirpm": 1470000,
+  "speed_error_millirpm": 5000
+}

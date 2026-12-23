@@ -1,0 +1,6 @@
+{
+  "case_id": "SLIP-CASE-001",
+  "review_id": "SLIP-DEMO-A",
+  "as_of": "2026-12-23T12:00:30Z",
+  "description": "复核合成异步电机极数、频率与有符号轴速边界的同步转速/转差区间，交工程师审核。"
+}
