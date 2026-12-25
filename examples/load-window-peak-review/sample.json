@@ -1,0 +1,6 @@
+{
+  "case_id": "PEAK-CASE-001",
+  "review_id": "PEAK-DEMO-A",
+  "as_of": "2026-12-25T12:00:30Z",
+  "description": "复核合成分段恒定负载的900秒滑动窗口最大平均功率及贡献，交能源工程师审核。"
+}

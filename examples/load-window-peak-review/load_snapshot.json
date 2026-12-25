@@ -1,0 +1,29 @@
+{
+  "source": "load-trace-demo-01",
+  "review_id": "PEAK-DEMO-A",
+  "issued_at": "2026-12-25T12:00:00Z",
+  "asset_id": "LINE-01",
+  "observation_start": "2026-12-25T11:30:00Z",
+  "power_unit": "W",
+  "time_unit": "s",
+  "piecewise_constant_watts": true,
+  "full_observation": true,
+  "declared_complete": true,
+  "segments": [
+    {
+      "start_s": 0,
+      "end_s": 600,
+      "watts": 1000
+    },
+    {
+      "start_s": 600,
+      "end_s": 1200,
+      "watts": 5000
+    },
+    {
+      "start_s": 1200,
+      "end_s": 1800,
+      "watts": 2000
+    }
+  ]
+}
