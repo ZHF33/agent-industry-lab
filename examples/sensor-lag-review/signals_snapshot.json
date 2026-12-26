@@ -1,0 +1,42 @@
+{
+  "source": "paired-signals-demo-01",
+  "review_id": "LAG-DEMO-A",
+  "issued_at": "2026-12-26T12:00:12Z",
+  "sensor_pair_id": "PAIR-01",
+  "observation_start": "2026-12-26T12:00:00Z",
+  "period_ms": 1000,
+  "value_unit": "raw_count",
+  "uniform_grid": true,
+  "same_quantity": true,
+  "same_response_direction": true,
+  "no_clipping_declared": true,
+  "declared_complete": true,
+  "a": [
+    1,
+    4,
+    2,
+    8,
+    3,
+    9,
+    5,
+    11,
+    6,
+    10,
+    7,
+    12
+  ],
+  "b": [
+    20,
+    -10,
+    3,
+    9,
+    5,
+    17,
+    7,
+    19,
+    11,
+    23,
+    13,
+    21
+  ]
+}
