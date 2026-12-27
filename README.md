@@ -92,11 +92,11 @@
 
 [课程发布页](llm-zero-to-one/README.md) · [365个单元计划](llm-zero-to-one/PLAN-365.md) · [资料与许可](llm-zero-to-one/SOURCES.md) · [密钥存放边界](llm-zero-to-one/lessons/day-065.md)
 
-从Python与接口基础进入RAG、Agent、微调、推理优化和可靠性；每天配讲解、练习与交付要求。参考Datawhale与Maxime Labonne开源课程，独立编排原创案例。计划与已发布正文分别列出。
+从Python与接口基础进入RAG、Agent、微调、推理优化和可靠性；每天配讲解、练习与交付要求。参考Datawhale与Maxime Labonne开源课程，独立编排原创案例。计划与已发布正文分别列出；正文现覆盖Day001–065。
 
 ## 基建知识库
 
-[每日基建拆解](knowledge-base/README.md)：业务问题、原理、最小示例、验证与选型。首篇：[幂等、事务与重试](knowledge-base/01-idempotency.md)。
+[每日基建拆解](knowledge-base/README.md)（已发布01–76讲）：业务问题、原理、最小示例、验证与选型。首篇：[幂等、事务与重试](knowledge-base/01-idempotency.md)。
 
 项目基建评估使用[选型清单](docs/infrastructure-checklist.md)，覆盖模型、数据、检索、队列、工具、部署、观测、安全与恢复；按需采用。
 

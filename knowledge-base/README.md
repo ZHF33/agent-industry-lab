@@ -58,6 +58,31 @@
 | [48：优先队列、最短路径与不可达](48-priority-queues-and-shortest-paths.md) | 有向地图、优先队列与不可达。附离线示例 |
 | [49：业务日历与覆盖边界](49-business-calendars-and-coverage-boundaries.md) | 工作日计数、覆盖例外与未知日期。附离线示例 |
 | [50：等待图、死锁环与一致快照](50-wait-for-graphs-and-consistent-snapshots.md) | 等待者到持有者的图、逐边环证据与一致采集。附离线示例 |
+| [51：分段插值、误差映射与覆盖边界](51-piecewise-interpolation-and-coverage.md) | 原理、手算与[课堂示例](examples/tank_interpolation_lab.py) |
+| [52：梯形累计、不等间隔与采样覆盖](52-trapezoidal-integration-and-sampling-coverage.md) | 原理、手算与[课堂示例](examples/flow_trapezoid_lab.py) |
+| [53：加权质量守恒与混配可行条件](53-weighted-mass-balance-and-feasibility.md) | 原理、手算与[课堂示例](examples/two_lot_balance_lab.py) |
+| [54：中位数、MAD与相对筛查边界](54-median-mad-and-relative-screening.md) | 原理、手算与[课堂示例](examples/cycle_mad_lab.py) |
+| [55：最小最大目标、双机负载与最优性范围](55-minimax-loads-and-scheduling-bounds.md) | 原理、手算与[课堂示例](examples/two_machine_balance_lab.py) |
+| [56：区间传播、最坏组合与变量相关性](56-interval-propagation-and-dependency.md) | 原理、手算与[课堂示例](examples/fit_interval_lab.py) |
+| [57：复合比率、同口径抵消与损失时间分解](57-compound-ratios-and-loss-decomposition.md) | 原理、手算与[课堂示例](examples/oee_decomposition_lab.py) |
+| [58：Pareto累计覆盖、分母口径与并列边界](58-pareto-cumulative-coverage-and-ties.md) | 原理、手算与[课堂示例](examples/pareto_coverage_lab.py) |
+| [59：量纲分析、压力功率与测量边界](59-dimensional-analysis-and-power-boundaries.md) | 原理、手算与[课堂示例](examples/pump_power_lab.py) |
+| [60：两工序递推、机器互斥与流水排程](60-flowshop-recurrence-and-resource-constraints.md) | 原理、手算与[课堂示例](examples/flowshop_recurrence_lab.py) |
+| [61：样本方差、自由度与重复测量的边界](61-sample-variance-and-repeatability.md) | 原理、手算与[课堂示例](examples/repeatability_variance_lab.py) |
+| [62：期望值、场景权重与决策口径](62-expectation-and-scenario-weights.md) | 原理、手算与[课堂示例](examples/scenario_expectation_lab.py) |
+| [63：整数可行性、共享资源与生产组合](63-integer-feasibility-and-resource-constraints.md) | 原理、手算与[课堂示例](examples/integer_mix_lab.py) |
+| [64：均方根、直流分量与有限采样窗口](64-rms-dc-and-finite-windows.md) | 原理、手算与[课堂示例](examples/velocity_rms_lab.py) |
+| [65：绝压、温度与参考气量](65-absolute-pressure-and-reference-volume.md) | 原理、手算与[课堂示例](examples/receiver_decay_lab.py) |
+| [66：最小二乘、拟合方向与残差](66-least-squares-and-residuals.md) | 原理、手算与[课堂示例](examples/linear_fit_lab.py) |
+| [67：杆件热伸长、间隙和单位缩放](67-linear-expansion-and-scaled-units.md) | 原理、手算与[课堂示例](examples/thermal_growth_lab.py) |
+| [68：时间区间的并集——重叠停机不能重复累计](68-interval-union-and-time-measure.md) | 原理、手算与[课堂示例](examples/interval_union_lab.py) |
+| [69：直流馈线的回路电阻、压降与单位链](69-dc-loop-resistance-and-voltage-drop.md) | 原理、手算与[课堂示例](examples/dc_feeder_lab.py) |
+| [70：累积表回卷、采样间隔与增量可辨识性](70-totalizer-rollover-and-identifiability.md) | 原理、手算与[课堂示例](examples/totalizer_lab.py) |
+| [71：称重件数、质量区间与整数可行集合](71-weight-intervals-and-integer-counts.md) | 原理、手算与[课堂示例](examples/weight_count_lab.py) |
+| [72：最早交期排序、最大延迟与相邻交换](72-edd-and-maximum-lateness.md) | 原理、手算与[课堂示例](examples/edd_sequence_lab.py) |
+| [73：同步转速、转差与有符号比率的端点包络](73-induction-slip-and-signed-intervals.md) | 原理、手算与[课堂示例](examples/induction_slip_lab.py) |
+| [74：滑动窗口平均功率、重叠积分与候选边界](74-rolling-windows-and-peak-boundaries.md) | 原理、手算与[课堂示例](examples/load_window_lab.py) |
+| [75：双信号滞后搜索、共同窗口与相关性的边界](75-common-window-lag-and-correlation.md) | 原理、手算与[课堂示例](examples/sensor_lag_lab.py) |
 | [76：复合齿轮传动、有符号比率与逐级证据](76-compound-gears-and-signed-speed.md) | 同轴共速、逐级负齿数比、精确分数与方向。附离线示例 |
 
 ## 学习方向

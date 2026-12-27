@@ -67,6 +67,31 @@
 | [Day 037](lessons/day-037.md) | 类型转换的风险 | 信息丢失、真值及显式整数合同 |
 | [Day 038](lessons/day-038.md) | 字段白名单 | 输入允许字段、必填校验与输出投影 |
 | [Day 039](lessons/day-039.md) | 日期字符串解析——先看写法，再看日历 | 规范日期、日历有效性与时刻边界 |
+| [Day 040](lessons/day-040.md) | 统一时间口径 | 机制、反例与[课堂示例](examples/day040_utc_normalization_lab.py) |
+| [Day 041](lessons/day-041.md) | 正则表达式入门 | 机制、反例与[课堂示例](examples/day041_regex_lab.py) |
+| [Day 042](lessons/day-042.md) | 字符串清理 | 机制、反例与[课堂示例](examples/day042_string_cleaning_lab.py) |
+| [Day 043](lessons/day-043.md) | Unicode姓名比较 | 机制、反例与[课堂示例](examples/day043_unicode_name_lab.py) |
+| [Day 044](lessons/day-044.md) | 单位与数量 | 机制、反例与[课堂示例](examples/day044_quantity_units_lab.py) |
+| [Day 045](lessons/day-045.md) | 金额Decimal | 机制、反例与[课堂示例](examples/day045_decimal_money_lab.py) |
+| [Day 046](lessons/day-046.md) | 记录唯一编号 | 机制、反例与[课堂示例](examples/day046_record_identity_lab.py) |
+| [Day 047](lessons/day-047.md) | 重复事件识别 | 机制、反例与[课堂示例](examples/day047_event_replay_lab.py) |
+| [Day 048](lessons/day-048.md) | 列表排序与筛选 | 机制、反例与[课堂示例](examples/day048_sort_filter_lab.py) |
+| [Day 049](lessons/day-049.md) | 按键关联资料 | 机制、反例与[课堂示例](examples/day049_key_join_lab.py) |
+| [Day 050](lessons/day-050.md) | 一对多关系 | 机制、反例与[课堂示例](examples/day050_one_to_many_lab.py) |
+| [Day 051](lessons/day-051.md) | 汇总与分组 | 机制、反例与[课堂示例](examples/day051_group_summary_lab.py) |
+| [Day 052](lessons/day-052.md) | 函数拆分 | 机制、反例与[课堂示例](examples/day052_function_split_lab.py) |
+| [Day 053](lessons/day-053.md) | 模块与导入 | 机制、反例与[课堂示例](examples/day053_module_import_lab.py) |
+| [Day 054](lessons/day-054.md) | 虚拟环境原理 | 机制、反例与[课堂示例](examples/day054_env_probe_lab.py) |
+| [Day 055](lessons/day-055.md) | 安装与锁定依赖 | 机制、反例与[课堂示例](examples/day055_pin_contract_lab.py) |
+| [Day 056](lessons/day-056.md) | 配置与环境变量 | 机制、反例与[课堂示例](examples/day056_config_lab.py) |
+| [Day 057](lessons/day-057.md) | 日志脱敏 | 机制、反例与[课堂示例](examples/day057_redaction_lab.py) |
+| [Day 058](lessons/day-058.md) | 编写一个断言 | 机制、反例与[课堂示例](examples/day058_assert_lab.py) |
+| [Day 059](lessons/day-059.md) | 测试正常与异常输入 | 机制、反例与[课堂示例](examples/day059_input_tests_lab.py) |
+| [Day 060](lessons/day-060.md) | 资料清洗小项目验收 | 机制、反例与[课堂示例](examples/day060_cleaning_project.py) |
+| [Day 061](lessons/day-061.md) | API像服务窗口 | 机制、反例与[课堂示例](examples/day061_api_window_lab.py) |
+| [Day 062](lessons/day-062.md) | HTTP请求与响应 | 机制、反例与[课堂示例](examples/day062_http_bytes_lab.py) |
+| [Day 063](lessons/day-063.md) | 方法路径请求头 | 机制、反例与[课堂示例](examples/day063_route_headers_lab.py) |
+| [Day 064](lessons/day-064.md) | 状态码与业务结果 | 机制、反例与[课堂示例](examples/day064_business_state_lab.py) |
 | [Day 065](lessons/day-065.md) | 密钥存放边界 | 配置与认证请求头、模型上下文边界及合成分支实验 |
 
 其余单元见计划，发布后才加入此表。不创建空正文或把规划链接伪装成已发布课程。
