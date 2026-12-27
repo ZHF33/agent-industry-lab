@@ -58,6 +58,7 @@
 | [48：优先队列、最短路径与不可达](48-priority-queues-and-shortest-paths.md) | 有向地图、优先队列与不可达。附离线示例 |
 | [49：业务日历与覆盖边界](49-business-calendars-and-coverage-boundaries.md) | 工作日计数、覆盖例外与未知日期。附离线示例 |
 | [50：等待图、死锁环与一致快照](50-wait-for-graphs-and-consistent-snapshots.md) | 等待者到持有者的图、逐边环证据与一致采集。附离线示例 |
+| [76：复合齿轮传动、有符号比率与逐级证据](76-compound-gears-and-signed-speed.md) | 同轴共速、逐级负齿数比、精确分数与方向。附离线示例 |
 
 ## 学习方向
 
