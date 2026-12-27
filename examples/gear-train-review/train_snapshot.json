@@ -1,0 +1,51 @@
+{
+  "source": "gear-train-snapshot-demo-01",
+  "review_id": "GEAR-DEMO-A",
+  "issued_at": "2026-12-27T12:00:00Z",
+  "train_id": "TRAIN-01",
+  "speed_unit": "rpm",
+  "input_speed_rpm": 900,
+  "direction_convention": "common_axis_view",
+  "fixed_axes": true,
+  "parallel_axes": true,
+  "rigid_same_shaft": true,
+  "declared_complete": true,
+  "gears": [
+    {
+      "id": "G1",
+      "shaft": "A",
+      "teeth": 20,
+      "module_um": 2000
+    },
+    {
+      "id": "G2",
+      "shaft": "B",
+      "teeth": 60,
+      "module_um": 2000
+    },
+    {
+      "id": "G3",
+      "shaft": "B",
+      "teeth": 15,
+      "module_um": 3000
+    },
+    {
+      "id": "G4",
+      "shaft": "C",
+      "teeth": 45,
+      "module_um": 3000
+    }
+  ],
+  "stages": [
+    {
+      "driver": "G1",
+      "driven": "G2",
+      "mesh": "external_spur"
+    },
+    {
+      "driver": "G3",
+      "driven": "G4",
+      "mesh": "external_spur"
+    }
+  ]
+}
