@@ -1,0 +1,14 @@
+{
+  "source": "current-loop-reading-demo-01",
+  "review_id": "LOOP-DEMO-A",
+  "issued_at": "2026-12-28T12:00:00Z",
+  "channel_id": "AI-01",
+  "current_unit": "uA",
+  "pressure_reference": "gauge",
+  "current_uA": 12000,
+  "absolute_error_uA": 100,
+  "declared_linear": true,
+  "scaling_confirmed": true,
+  "unclipped_reading": true,
+  "declared_complete": true
+}

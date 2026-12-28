@@ -1,0 +1,6 @@
+{
+  "case_id": "LOOP-CASE-001",
+  "review_id": "LOOP-DEMO-A",
+  "as_of": "2026-12-28T12:00:30Z",
+  "description": "请按合成4–20mA量程核对压力区间，保留越界和端点证据，交仪表工程师审核。"
+}
