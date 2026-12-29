@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Cylinder Force Review](examples/cylinder-force-review/README.md) | LangGraph, n8n, FastAPI | Opposed chamber pressures, signed ideal force enclosure and engineer review |
 | [Current Loop Range Review](examples/current-loop-range-review/README.md) | LangGraph, n8n, FastAPI | Exact 4-20mA interval scaling, out-of-range evidence and instrumentation review |
 | [Gear Train Review](examples/gear-train-review/README.md) | LangGraph, n8n, FastAPI | Signed compound-gear shaft speeds, exact tooth ratios and mechanical review |
 | [Sensor Lag Review](examples/sensor-lag-review/README.md) | LangGraph, n8n, FastAPI | Common-window lag candidates, sign-aware exact correlation and engineer review |

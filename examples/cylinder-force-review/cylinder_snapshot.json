@@ -1,0 +1,18 @@
+{
+  "source": "cylinder-force-snapshot-demo-01",
+  "review_id": "CYL-DEMO-A",
+  "issued_at": "2026-12-29T12:00:00Z",
+  "cylinder_id": "CYL-01",
+  "pressure_unit": "kPa_g",
+  "diameter_unit": "mm",
+  "bore_mm": 40,
+  "rod_mm": 20,
+  "cap_kpa_g": 400,
+  "cap_error_kpa": 10,
+  "rod_side_kpa_g": 100,
+  "rod_side_error_kpa": 5,
+  "double_acting_single_rod": true,
+  "simultaneous_pressures": true,
+  "dimensions_confirmed": true,
+  "declared_complete": true
+}
