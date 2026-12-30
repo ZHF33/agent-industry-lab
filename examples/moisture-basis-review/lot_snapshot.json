@@ -1,0 +1,14 @@
+{
+  "source": "moisture-basis-lot-demo-01",
+  "review_id": "MOIST-DEMO-A",
+  "issued_at": "2026-12-30T12:00:00Z",
+  "lot_id": "LOT-01",
+  "total_mass_g": 100000,
+  "mass_unit": "g",
+  "basis": "wet",
+  "wet_basis_permille": 200,
+  "absolute_error_permille": 10,
+  "homogeneous": true,
+  "dry_solids_conserved": true,
+  "declared_complete": true
+}
