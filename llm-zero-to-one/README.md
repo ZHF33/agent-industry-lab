@@ -93,6 +93,7 @@
 | [Day 063](lessons/day-063.md) | 方法路径请求头 | 机制、反例与[课堂示例](examples/day063_route_headers_lab.py) |
 | [Day 064](lessons/day-064.md) | 状态码与业务结果 | 机制、反例与[课堂示例](examples/day064_business_state_lab.py) |
 | [Day 065](lessons/day-065.md) | 密钥存放边界 | 配置与认证请求头、模型上下文边界及合成分支实验 |
+| [Day 068](lessons/day-068.md) | 角色消息结构 | 服务端组装、历史来源与[课堂示例](examples/day068_role_assembly_lab.py) |
 
 其余单元见计划，发布后才加入此表。不创建空正文或把规划链接伪装成已发布课程。
 

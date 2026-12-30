@@ -84,6 +84,7 @@
 | [74：滑动窗口平均功率、重叠积分与候选边界](74-rolling-windows-and-peak-boundaries.md) | 原理、手算与[课堂示例](examples/load_window_lab.py) |
 | [75：双信号滞后搜索、共同窗口与相关性的边界](75-common-window-lag-and-correlation.md) | 原理、手算与[课堂示例](examples/sensor_lag_lab.py) |
 | [76：复合齿轮传动、有符号比率与逐级证据](76-compound-gears-and-signed-speed.md) | 同轴共速、逐级负齿数比、精确分数与方向。附离线示例 |
+| [79：湿基、干基与脱水中的干物质守恒](79-moisture-bases-and-dry-solids.md) | 含水率分母、干物质守恒、脱水区间及[课堂示例](examples/moisture_basis_lab.py) |
 
 ## 学习方向
 
