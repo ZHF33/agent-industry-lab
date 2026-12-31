@@ -1,0 +1,33 @@
+{
+  "source": "sampling-alias-acquisition-demo-01",
+  "review_id": "ALIAS-DEMO-A",
+  "issued_at": "2026-12-31T12:00:00Z",
+  "acquisition_id": "DAQ-01",
+  "frequency_unit": "Hz",
+  "sampling_rate_hz": 1000,
+  "observed_frequency_hz": 100,
+  "absolute_error_hz": 1,
+  "uniform_sampling": true,
+  "clock_confirmed": true,
+  "no_resampling": true,
+  "real_sinusoid_declared": true,
+  "declared_complete": true,
+  "candidates": [
+    {
+      "id": "F1",
+      "frequency_hz": 100
+    },
+    {
+      "id": "F2",
+      "frequency_hz": 900
+    },
+    {
+      "id": "F3",
+      "frequency_hz": 1100
+    },
+    {
+      "id": "F4",
+      "frequency_hz": 1900
+    }
+  ]
+}

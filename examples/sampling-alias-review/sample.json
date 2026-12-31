@@ -1,0 +1,6 @@
+{
+  "case_id": "ALIAS-CASE-001",
+  "review_id": "ALIAS-DEMO-A",
+  "as_of": "2026-12-31T12:00:30Z",
+  "description": "Review declared frequency aliases only; preserve ambiguity and request human review."
+}
