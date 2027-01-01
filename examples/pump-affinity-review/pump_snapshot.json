@@ -1,0 +1,19 @@
+{
+  "source": "pump-snapshot-demo-01",
+  "review_id": "AFFINITY-DEMO-A",
+  "pump_id": "PUMP-01",
+  "issued_at": "2027-01-01T12:00:00Z",
+  "units": {"speed": "rpm", "flow": "L/min", "head": "m", "shaft_power": "W"},
+  "reference_speed_rpm": 2000,
+  "target_speed_rpm": 1000,
+  "target_speed_absolute_error_rpm": 100,
+  "reference_flow_l_min": 100,
+  "reference_head_m": 40,
+  "reference_shaft_power_w": 10000,
+  "same_pump": true,
+  "same_impeller": true,
+  "same_fluid": true,
+  "homologous_points_declared": true,
+  "constant_efficiency_assumed": true,
+  "reference_values_exact": true
+}

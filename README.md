@@ -9,6 +9,7 @@
 | [Bakery Agent source](examples/bakery-agent/README.md) | Dify, n8n, Python API, SQLite | Portable core source + synthetic fixtures; local demo verified |
 | [Agentic-VSDR](docs/existing-agents.md#agentic-vsdr) | Vision-language diagnosis, restoration tools | Existing research simulation; real-model evaluation separate |
 | [Bakery Content Review Skill](examples/bakery-review/README.md) | FastAPI, SQLite, structured evidence, n8n adapter | Local API implementation; see verification report |
+| [Pump Affinity Review](examples/pump-affinity-review/README.md) | LangGraph, n8n, FastAPI | Ideal same-pump speed projections, exact flow/head/shaft-power intervals and engineer review |
 | [Sampling Alias Review](examples/sampling-alias-review/README.md) | LangGraph, n8n, FastAPI | Declared real-sinusoid folding candidates, ambiguity evidence and engineer review |
 | [Moisture Basis Review](examples/moisture-basis-review/README.md) | LangGraph, n8n, FastAPI | Wet/dry moisture bases, conserved dry solids and signed water-removal evidence |
 | [Cylinder Force Review](examples/cylinder-force-review/README.md) | LangGraph, n8n, FastAPI | Opposed chamber pressures, signed ideal force enclosure and engineer review |
