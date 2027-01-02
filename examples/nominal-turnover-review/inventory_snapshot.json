@@ -1,0 +1,20 @@
+{
+  "source": "inventory-snapshot-demo-01",
+  "review_id": "TURNOVER-DEMO-A",
+  "vessel_id": "VESSEL-01",
+  "issued_at": "2027-01-02T12:00:00Z",
+  "units": {
+    "volume": "L",
+    "flow": "L/min",
+    "time": "min"
+  },
+  "volume_l": 1000,
+  "volume_absolute_error_l": 100,
+  "flow_l_min": 100,
+  "flow_absolute_error_l_min": 10,
+  "constant_inventory": true,
+  "steady_throughflow": true,
+  "same_control_volume": true,
+  "single_liquid_phase": true,
+  "volumetric_basis_consistent": true
+}

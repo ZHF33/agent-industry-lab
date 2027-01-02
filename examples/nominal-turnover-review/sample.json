@@ -1,0 +1,6 @@
+{
+  "case_id": "TURNOVER-CASE-001",
+  "review_id": "TURNOVER-DEMO-A",
+  "as_of": "2027-01-02T12:00:30Z",
+  "description": "复核储液名义周转时间V/Q的完整区间与12 min合成预算，保留假设及实际停留时间限制，不执行设备或消息动作。"
+}
